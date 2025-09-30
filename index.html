@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PAYYAVULA ABHILASH| Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+  <script>
+const roles = [ "Python Developer", "Web Developer", "SQL"];
+let i = 0, j = 0, current = "", isDeleting = false;
+
+function type() {
+  current = roles[i];
+  document.getElementById("typing").textContent = current.substring(0, j);
+
+  if (!isDeleting && j < current.length) {
+    j++;
+    setTimeout(type, 100);
+  } else if (isDeleting && j > 0) {
+    j--;
+    setTimeout(type, 50);
+  } else {
+    isDeleting = !isDeleting;
+    if (!isDeleting) i = (i + 1) % roles.length;
+    setTimeout(type, 1000);
+  }
+}
+type();
+</script>
+
+
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+    <button onclick="document.body.classList.toggle('dark')" style="margin-left:20px; padding:6px 12px; border:none; border-radius:5px; cursor:pointer;">🌙</button>
+
+  </nav>
+
+  <!-- Hero Section -->
+ <header>
+  <div>
+    <h1>PAYYAVULA ABHILASH</h1>
+   
+  </div>
+</header>
+
+
+  <!-- About -->
+ 
+  <section id="about">
+  <h2>About Me</h2>
+  <div style="text-align:center;">
+    <img src="html abhi.jpeg" alt="PAYYAVULA ABHILASH" style="width:200px;height:170px;border-radius:50%;box-shadow:0 4px 10px rgba(0,0,0,0.3);margin-bottom:20px;">
+    <p style="max-width:800px;margin:auto;">
+      I am PAYYAVULA ABHILASH, pursuing B.E in Computer Science Engineering at Sathyabama institute Of Science and Technology with a CGPA of 7.61. 
+      I am passionate about building innovative projects, solving real-world problems, and exploring opportunities in Web Development, Python, and SQL.
+    </p>
+  </div>
+</section>
+
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education">
+      <div class="card">
+        <h3>Sathyabama institute Of Science And Technology</h3>
+        <p>B.E in Computer Science Engineering (2021 - 2025)</p>
+        <p>CGPA: 7.61</p>
+      </div>
+      <div class="card">
+        <h3>Sri Chaitanya Junior College</h3>
+        <p>Intermediate (MPC) (2019 - 2021)</p>
+        <p>Percentage: 93.6%</p>
+      </div>
+      <div class="card">
+        <h3>Sri Chaitanya (E.M) High School</h3>
+        <p>SSC (2018 - 2019)</p>
+        <p>CGPA: 9.7</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <div class="card">⚡ Python</div>
+      <div class="card">🗄️ SQL</div>
+      <div class="card">🌐 HTML, CSS, JavaScript</div>
+      <div class="card">⚙️ Django</div>
+      <!-- <div class="card">☁️ Cloud & Cybersecurity (Certified)</div>
+      <div class="card">🤖 AI & Machine Learning</div> -->
+    </div>
+  </section>
+  <!--certifications-->
+  <section id="certifications">
+  <h2>Certifications</h2>
+  <div class="skills">
+    <div class="card">✅ Autonomous Database On Oracle</div>
+    <div class="card">✅ Nasscom Digital 101</div>
+    <!-- <div class="card">✅ Cloud Computing</div> -->
+    <!-- <div class="card">✅ NPTEL – IIOT (Industry 4.0)</div> -->
+  </div>
+</section>
+
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Forcasting Air Quality Index Using Genetic Algorithm-Enhanced Extreme Learning Machine</h3>
+        <p>Dataset are available from Kaggle, air quality monitoring sites and divided into two Training and Testing.Machine Learning algorithms employed for this are Linear Regression, Decision Tree, Random Forest,Artificial Neural Network, Support Vector Machine.</p>
+      
+  </section>
+
+  <!-- Resume -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <a href="PAYYAVULA_ABHILASH_IT.pdf" class="resume-btn" target="_blank">📄 Download Resume</a>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p style="text-align:center;">📧 
+      <a href="mailto:pabhilash253@gmail.com">pabhilash253@gmail.com</a>
+    </p>
+    <p style="text-align:center;">📱 9346253573</p>
+    <p style="text-align:center;">🔗 
+      <a href="https://www.linkedin.com/in/p-abhilash-b60644251" target="_blank">LinkedIn</a>
+    </p>
+  </section>
+  <form action="pabhilash253@gmail.com" method="post" enctype="text/plain" style="text-align:center; margin-top:20px;">
+  <input type="text" name="name" placeholder="Your Name" required style="padding:10px;width:250px;margin:5px;"><br>
+  <input type="email" name="email" placeholder="Your Email" required style="padding:10px;width:250px;margin:5px;"><br>
+  <textarea name="message" placeholder="Your Message" required style="padding:10px;width:250px;margin:5px;"></textarea><br>
+  <button type="submit" style="padding:10px 20px;background:#ff9800;color:#fff;border:none;border-radius:5px;cursor:pointer;">Send</button>
+</form>
+
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 PAYYAVULA ABHILASH | Built with ❤️ using HTML & CSS</p>
+  </footer>
+
+</body>
+</html>
